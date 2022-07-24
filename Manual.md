@@ -25,7 +25,7 @@ Capture camera image and save to a specified path.
 
 # How to use
 
-## Version 0.5.0 Update: 
+## Version 0.5.0 Update
 
 Recommend use component **Capture with config**
 
