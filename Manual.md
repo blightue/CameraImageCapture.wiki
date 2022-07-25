@@ -31,7 +31,7 @@ Recommend use component **Capture with config**
 
 ![Config Gif](https://github.com/blightue/UnityCameraImageCapture/blob/main/Resource/CaptureConfig.gif)
 
-## Installation instructions
+## Capture Image
 
 ### Editor
 
