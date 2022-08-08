@@ -1,10 +1,10 @@
 # SuiSuiShou.CIC.Core
 
-## Classes
+## Interface
 
-### CameraImageCaptureBase
+### ICameraImageCaptureCore
 
-> Class in SuiSuiShou.CIC.Core
+> Interface in SuiSuiShou.CIC.Core
 
 #### Description
 
@@ -21,5 +21,11 @@ The base class of CameraImageCapture
 |IsOverrideCameraResolution|bool|Get, Set|When set to False, ImageResolution will follow the camera pixel size|
 |SaveFolderPath|string|Get, Set|Target folder for file write|
 |FileName|string|Get, Set|Image file name|
+
+#### Public Method
+
+|Public Name|Paramters|Return|Description|
+|---|---|---|---|
+|CaptureAndSaveImage|void|void|Capture and write image file to the target path|
 
 # SuiSuiShou.CIC.Data
