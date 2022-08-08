@@ -27,5 +27,6 @@ The base class of CameraImageCapture
 |Public Name|Paramters|Return|Description|
 |---|---|---|---|
 |CaptureAndSaveImage|void|void|Capture and write image file to the target path|
+|CaptureImage|Camera camera, Vector2Int resolution, int depth|Texture2D|Get the camera texture2d asset|
 
 # SuiSuiShou.CIC.Data
