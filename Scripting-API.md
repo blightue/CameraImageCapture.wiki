@@ -8,7 +8,7 @@
 
 #### Description
 
-The base class of CameraImageCapture
+The core interface of CameraImageCapture
 
 #### Properties
 |Propertiy Name|Type|Permission|Description|
