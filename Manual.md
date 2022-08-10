@@ -75,6 +75,10 @@ public class SampleScript : MonoBehaviour
     {
         cic.FileName = "Sample";
         cic.ImageResolution = new Vector2Int(1920, 1080);
+    }
+
+    private void Update()
+    {
         cic.CaptureAndSaveImage();
     }
 }
